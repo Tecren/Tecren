@@ -1,17 +1,20 @@
 <img src="imagens/header_github.png" alt="Header banner" width="100%" />
 
 <div align="center">
-  <a href="YOUR_DISCORD_PROFILE_URL">
-    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=393E46&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="Discord" />
+  <a href="https://discord.com/users/705137653833662535">
+    <img src="https://img.shields.io/static/v1?message=Discord&label=&color=393E46&style=for-the-badge" height="40" alt="Discord" />
   </a>
+  &nbsp;&nbsp;
   <a href="mailto:gui.cmachado10@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=393E46&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="Gmail" />
+    <img src="https://img.shields.io/static/v1?message=Gmail&label=&color=393E46&style=for-the-badge" height="40" alt="Gmail" />
   </a>
-  <a href="YOUR_LINKEDIN_PROFILE_URL">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=393E46&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="LinkedIn" />
+  &nbsp;&nbsp;
+  <a href="www.linkedin.com/in/guilherme-machado-15a574366">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&label=&color=393E46&style=for-the-badge" height="40" alt="LinkedIn" />
   </a>
+  &nbsp;&nbsp;
   <a href="https://guilhermecm.netlify.app">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=vercel&label=&color=393E46&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="Portfolio" />
+    <img src="https://img.shields.io/static/v1?message=Portfolio&label=&color=393E46&style=for-the-badge" height="40" alt="Portfolio" />
   </a>
 </div>
 
