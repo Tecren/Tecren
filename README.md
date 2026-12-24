@@ -9,11 +9,11 @@
     <img src="https://img.shields.io/static/v1?message=Gmail&label=&color=393E46&style=for-the-badge" height="40" alt="Gmail" />
   </a>
   &nbsp;&nbsp;
-  <a href="www.linkedin.com/in/guilherme-machado-15a574366">
+  <a href="https://www.linkedin.com/in/guilherme-machado-15a574366">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&label=&color=393E46&style=for-the-badge" height="40" alt="LinkedIn" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://guilhermecm.netlify.app">
+  <a href="https://guilhermeconti.com">
     <img src="https://img.shields.io/static/v1?message=Portfolio&label=&color=393E46&style=for-the-badge" height="40" alt="Portfolio" />
   </a>
 </div>
