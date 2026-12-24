@@ -1,6 +1,6 @@
 <img src="imagens/header_github.png" alt="Header banner" width="100%" />
 
-<table align="center">
+<table align="center" frame="void" rules="none" cellpadding="0" cellspacing="8">
   <tr>
     <td>
       <a href="https://discord.com/users/705137653833662535">
