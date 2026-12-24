@@ -1,22 +1,29 @@
 <img src="imagens/header_github.png" alt="Header banner" width="100%" />
 
-<div align="center">
-  <a href="https://discord.com/users/705137653833662535">
-    <img src="https://img.shields.io/static/v1?message=Discord&label=&color=393E46&style=for-the-badge" height="40" alt="Discord" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="mailto:gui.cmachado10@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&label=&color=393E46&style=for-the-badge" height="40" alt="Gmail" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/guilherme-machado-15a574366">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&label=&color=393E46&style=for-the-badge" height="40" alt="LinkedIn" />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://guilhermeconti.com">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&label=&color=393E46&style=for-the-badge" height="40" alt="Portfolio" />
-  </a>
-</div>
+<table align="center">
+  <tr>
+    <td>
+      <a href="https://discord.com/users/705137653833662535">
+        <img src="https://img.shields.io/static/v1?message=Discord&label=&color=393E46&style=for-the-badge" height="40" alt="Discord" />
+      </a>
+    </td>
+    <td>
+      <a href="mailto:gui.cmachado10@gmail.com">
+        <img src="https://img.shields.io/static/v1?message=Gmail&label=&color=393E46&style=for-the-badge" height="40" alt="Gmail" />
+      </a>
+    </td>
+    <td>
+      <a href="https://www.linkedin.com/in/guilherme-machado-15a574366">
+        <img src="https://img.shields.io/static/v1?message=LinkedIn&label=&color=393E46&style=for-the-badge" height="40" alt="LinkedIn" />
+      </a>
+    </td>
+    <td>
+      <a href="https://guilhermeconti.com">
+        <img src="https://img.shields.io/static/v1?message=Portfolio&label=&color=393E46&style=for-the-badge" height="40" alt="Portfolio" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <br>
 
